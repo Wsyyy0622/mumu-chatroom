@@ -1,0 +1,8 @@
+{
+  "name": "mumu-chatroom",
+  "private": true,
+  "scripts": {
+    "build": "cd server && npm install && npm run build",
+    "start": "cd server && node server.js"
+  }
+}
